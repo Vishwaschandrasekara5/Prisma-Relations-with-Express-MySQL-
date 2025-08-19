@@ -1,0 +1,23 @@
+# Node.js dependencies
+node_modules/
+
+# Prisma generated client
+generated/
+
+# Environment variables (keep secrets safe)
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# Optional: Uncomment if you don’t want to commit lock files
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
